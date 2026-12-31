@@ -8,7 +8,7 @@ gem "rails", "~> 8.0.0"
 gem "sprockets"
 gem "sprockets-rails"
 
-gem "json", "< 3.0"
+gem "json", "< 4.0"
 gem "responders"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
