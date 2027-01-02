@@ -6,6 +6,9 @@ const show = slug => axios.get(`/tasks/${slug}`);
 
 const create = payload => axios.post("/tasks", { task: payload });
 
-const tasksApi = { fetch, show, create };
+const update = ({ slug, payload }) =>
+  axios.patch(`tasks/${slug}`, { task: payload });
+
+const tasksApi = { fetch, show, create, update };
 
 export default tasksApi;

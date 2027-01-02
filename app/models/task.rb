@@ -37,7 +37,7 @@ class Task < ApplicationRecord
       slug_candidate = slug_count.positive? ? "#{title_slug}-#{slug_count + 1}" : title_slug
 
       self.slug = slug_candidate
-end
+    end
 
     def slug_not_changed
       if will_save_change_to_slug? && self.persisted?
